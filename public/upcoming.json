@@ -1,0 +1,26 @@
+[
+    {
+        "SECURITYTYPE": "EQ",
+        "CompanyURL": "https://www.nseindia.com/market-data/issue-information?symbol=VMSTMT&series=EQ&type=Forthcoming",
+        "COMPANY": "VMS TMT Limited",
+        "SYMBOL": "VMSTMT",
+        "ISSUESTARTDATE": "17-Sep-2025",
+        "ISSUEENDDATE": "19-Sep-2025",
+        "STATUS": "Forthcoming",
+        "PRICERANGE": "94-99",
+        "ISSUESIZE": "1,50,00,000",
+        "DOWNLOAD": "-"
+    },
+    {
+        "SECURITYTYPE": "EQ",
+        "CompanyURL": "https://www.nseindia.com/market-data/issue-information?symbol=EUROPRATIK&series=EQ&type=Forthcoming",
+        "COMPANY": "Euro Pratik Sales Limited",
+        "SYMBOL": "EUROPRATIK",
+        "ISSUESTARTDATE": "16-Sep-2025",
+        "ISSUEENDDATE": "18-Sep-2025",
+        "STATUS": "Forthcoming",
+        "PRICERANGE": "235-247",
+        "ISSUESIZE": "1,92,08,377",
+        "DOWNLOAD": "-"
+    }
+]
