@@ -1,14 +1,14 @@
 "use client"
 
 import IpoCheckButton from "@/components/checkButton";
-import { useEffect, useState } from "react";
+import { useEffect, useState ,Suspense } from "react";
 import { supabase } from "../lib/SupaBaseClient";
 import { useSearchParams } from "next/navigation";
 
 
 
 
-export default function StatusPage() {
+ function StatusContent() {
     const [uid, setUid] = useState(null);
     const [rows, setRows] = useState([]);
     const [loading, setLoading] = useState(true);
@@ -97,4 +97,12 @@ export default function StatusPage() {
 
         </div>
     )
+}
+
+export default function StatusPage() {
+  return (
+    <Suspense fallback={<div className="mt-20 text-center">Loading page Please Wait...</div>}>
+      <StatusContent />
+    </Suspense>
+  );
 }
