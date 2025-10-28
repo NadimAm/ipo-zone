@@ -17,8 +17,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "IPO-Pro",
+  title: "IPO-Zone",
   description: "",
+  
 };
 
 
@@ -26,6 +27,8 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="" suppressHydrationWarning>
+    
+      
       <body suppressHydrationWarning
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
