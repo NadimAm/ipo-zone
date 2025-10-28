@@ -8,7 +8,7 @@ import { useSearchParams } from "next/navigation";
 
 
 
-export default function statusPage() {
+export default function StatusPage() {
     const [uid, setUid] = useState(null);
     const [rows, setRows] = useState([]);
     const [loading, setLoading] = useState(true);

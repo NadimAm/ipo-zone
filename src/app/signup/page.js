@@ -6,7 +6,7 @@ import Link from "next/link";
 
 
 
-export default function page() {
+export default function Page() {
   const [name, setName] = useState("")
   const [email , setEmail] = useState("")
   const [password , setPassword] = useState("")

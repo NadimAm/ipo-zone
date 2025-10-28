@@ -5,7 +5,7 @@ import IpoCard from "@/components/ipocard";
 import { useIpoContext } from "@/app/context/IpoContext";
 import { useEffect, useState, useMemo } from "react";
 
-export default function UpcomingPage() {
+export default function OngoingPage() {
   const [selectedIpo, setSelectedIpo] = useState(null);
   const [board, setBoard] = useState("mainboard");
   const { updatedData } = useIpoContext(); // 🔥 use cached IPO data from context
