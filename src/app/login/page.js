@@ -51,7 +51,7 @@ export default function LoginPage() {
 
  const handleGoogleLogin = async ()=>{
     const {error}= await supabase.auth.signInWithOAuth({provider:"google",
-        options:{ redirectTo:'ipo-zone.vercel.app'},
+        options:{ redirectTo:'https://ipo-zone.vercel.app'},
     });
     if (error) setErrorMsg(error.message)
  }
