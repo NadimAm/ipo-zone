@@ -188,21 +188,23 @@ export default function IPOTable({ filter }) {
   const end = start + entries;
   const visibleRows = filteredData.slice(start, end);
 
-  return (
+  return(
     <div>
       {/* Search & Controls */}
-      <div className="flex items-center justify-between flex-col pl-15">
-        <div className="flex gap-5 m-5 ">
+      <div className="flex items-center justify-between flex-col">
+        <div className="flex gap-5 m-5   ">
           <input
             type="text"
             placeholder="🔍 Search IPO..."
             value={searchInput}
             onChange={(e) => setSearchInput(e.target.value)}
-            className="w-60 md:w-80 px-4 py-2 border border-gray-300 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-blue-400 transition"
+            className="w-60 md:w-80  px-4 py-2 border border-gray-300 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-blue-400 transition"
           />
+          </div>
+          <div>
           <button
             onClick={() => setSearch(searchInput)}
-            className="bg-blue-500 shadow-xl text-white rounded-sm w-30 font-semibold text-xl cursor-pointer hover:opacity-60"
+            className= "m-5 h-10 bg-blue-500 shadow-xl text-white rounded-sm w-30 font-semibold text-xl cursor-pointer hover:opacity-60"
           >
             Search
           </button>
@@ -211,10 +213,11 @@ export default function IPOTable({ filter }) {
               setSearch("");
               setSearchInput("");
             }}
-            className="bg-blue-500 shadow-xl text-white rounded-sm w-30 font-semibold text-xl cursor-pointer hover:opacity-60 "
+            className="h-10 bg-blue-500 shadow-xl text-white rounded-sm w-30 font-semibold text-xl cursor-pointer hover:opacity-60 "
           >
             Clear
           </button>
+         
         </div>
         <div className="m-4">
           <RefreshPage /> <EntryOption entries={entries} setEntries={setEntries} />
@@ -224,7 +227,7 @@ export default function IPOTable({ filter }) {
       {/* Table */}
       <div
         ref={scrollRef}
-        className="w-full overflow-x-auto pl-4 pr-4 md:pl-4"
+        className="w-full overflow-x-auto p-4 "
         style={{ scrollBehavior: "smooth" }}
       >
         <table className="w-full min-w-[1200px] table-auto border-collapse border border-gray-400 text-center">
