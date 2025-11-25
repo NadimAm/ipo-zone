@@ -65,12 +65,12 @@ import { useSearchParams } from "next/navigation";
     return (
         <div className="mt-20 pb-20">
             <h1 className=" font-bold text-center text-2xl">Allotment Status for {ipo}</h1>
-            <div className="flex flex-col items-center ">
+            <div className="flex flex-col items-center">
                 <IpoCheckButton uid={uid} ipo={{ COMPANY: ipo, Status: "allotted" }} />
                 {rows.map((r) => (
                     <div
                         key={r.pan_number}
-                        className=" p-4 flex justify-between items-center w-130"
+                        className="flex justify-between items-center w-full md:w-130 p-5 ml-4 mr-4 mt-4 border-2 border-gray-200"
                     >
                         <div>
                             <div className="font-semibold">{r.pan_name}</div>

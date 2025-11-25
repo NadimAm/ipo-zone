@@ -48,11 +48,16 @@ export default function UpcomingPage() {
 
   return (
     <div className='relative mt-12'>
+      {upData.length===0 ? (
+      <p className="mt-20 text-center text-lg ">
+        No upcoming IPOs available
+      </p>
+    ) : (
       <div className="flex flex-wrap bg-gray-100 gap-4 p-4 sm:grid-cols-1 justify-center items-center">
         {upData.map((ipo) => (
           <IpoCard key={ipo.COMPANY} ipo={ipo} onClick={() => setSelectedIpo(ipo)} />
         ))}
-      </div>
+      </div>)};
       {/* Global Modal for expanded card */}
       <ExpandedCard ipo={selectedIpo} onClose={() => setSelectedIpo(null)} />
     </div>

@@ -18,7 +18,7 @@ useEffect(()=>{
 },[])
 
   return (
-    <nav className="flex justify-between  px-2 py-2  bg-blue-500 fixed top-0 left-0 right-0 z-40 ">
+    <nav className=" flex justify-between  px-2 py-2  bg-blue-500 fixed top-0 left-0 right-0 z-40 ">
       <div className="ml-2 text-4xl font-bold text-gray-100 italic  ">IPO-Zone</div>
       <div className="flex items-center gap-5 " >
         <div className="hidden md:flex items-center gap-5">

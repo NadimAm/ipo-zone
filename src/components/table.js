@@ -57,7 +57,7 @@ export default function IPOTable({ filter }) {
     fetchData();
   }, []);
 
-  // Compute updatedData with Status & Type
+  // Compute updatedData with Staitus & Type
   useEffect(() => {
     if (data.length === 0) return;
 
@@ -191,8 +191,8 @@ export default function IPOTable({ filter }) {
   return (
     <div>
       {/* Search & Controls */}
-      <div className="flex items-center justify-between flex-col md:flex-row">
-        <div className="flex gap-5 m-5">
+      <div className="flex items-center justify-between flex-col pl-15">
+        <div className="flex gap-5 m-5 ">
           <input
             type="text"
             placeholder="🔍 Search IPO..."
@@ -211,7 +211,7 @@ export default function IPOTable({ filter }) {
               setSearch("");
               setSearchInput("");
             }}
-            className="bg-blue-500 shadow-xl text-white rounded-sm w-30 font-semibold text-xl cursor-pointer hover:opacity-60"
+            className="bg-blue-500 shadow-xl text-white rounded-sm w-30 font-semibold text-xl cursor-pointer hover:opacity-60 "
           >
             Clear
           </button>
@@ -224,7 +224,7 @@ export default function IPOTable({ filter }) {
       {/* Table */}
       <div
         ref={scrollRef}
-        className="w-full overflow-x-auto p-0 md:p-4"
+        className="w-full overflow-x-auto pl-4 pr-4 md:pl-4"
         style={{ scrollBehavior: "smooth" }}
       >
         <table className="w-full min-w-[1200px] table-auto border-collapse border border-gray-400 text-center">

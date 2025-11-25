@@ -13,9 +13,9 @@ export default function Home() {
   useEffect(() => {
   const saved = localStorage.getItem("ipoFilter");
   if (saved && saved.trim() !== "") {
-    setFilter(saved.toLowerCase()); // normalize
+    setFilter(saved.toLowerCase()); 
   } else {
-    setFilter("all"); // fallback to "all"
+    setFilter("all"); 
   }
 }, []);
 
